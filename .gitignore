@@ -1,0 +1,9 @@
+# Ignore temporary or large files
+venv/
+.vscode/
+__pycache__/
+.ipynb_checkpoints/
+models/
+*.pkl
+*.h5
+.DS_Store
