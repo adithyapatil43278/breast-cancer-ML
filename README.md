@@ -1,4 +1,4 @@
-# Breast Cancer Classification (beast_cancer_ML)
+# Breast Cancer Classification (breast_cancer_ML)
 
 Brief project to preprocess the Wisconsin Breast Cancer dataset, train KNN / Naive Bayes / a simple Neural Network, and evaluate each model.
 
